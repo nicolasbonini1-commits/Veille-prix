@@ -19,6 +19,39 @@
       "date_achat": null,
       "etats": ["neuf", "occasion", "reconditionné"],
       "notes": "Usage quotidien, un peu de montage vidéo, Home Assistant et caméras. Mots de recherche et config minimale à valider par Nico."
+    },
+    {
+      "id": "moulinet-vanford-4000",
+      "nom": "Shimano Vanford 4000 F",
+      "recherche": "shimano vanford 4000",
+      "exclure": ["bobine", "manivelle", "hs", "pour pièces", "xg", "mhg"],
+      "gtin": null,
+      "prix_souhaite": 85,
+      "date_achat": "2027-01-01",
+      "etats": ["neuf", "occasion", "reconditionné"],
+      "notes": "1er choix. Version sans suffixe MHG ni XG : 215 g, 5,3:1, 87 cm par tour. Plafond 90 € port compris (85 € + 5 % = 89,25 €). Pas pressé, pas avant janvier 2027."
+    },
+    {
+      "id": "moulinet-ballistic-3000d",
+      "nom": "Daiwa Ballistic MQ LT 3000D",
+      "recherche": "daiwa ballistic mq 3000d",
+      "exclure": ["bobine", "manivelle", "hs", "pour pièces", "cxh", "xh"],
+      "gtin": null,
+      "prix_souhaite": 85,
+      "date_achat": "2027-01-01",
+      "etats": ["neuf", "occasion", "reconditionné"],
+      "notes": "215 g, 5,2:1, 77 cm par tour. Vérifier « MQ » (pas le Ballistic LT 2017) et l'absence de CXH. Plafond 90 € port compris (85 € + 5 % = 89,25 €). Pas pressé, pas avant janvier 2027."
+    },
+    {
+      "id": "moulinet-fuego-4000cp",
+      "nom": "Daiwa Fuego LT 2023 4000-CP",
+      "recherche": "daiwa fuego lt 4000-cp",
+      "exclure": ["bobine", "manivelle", "hs", "pour pièces", "cxh", "xh"],
+      "gtin": null,
+      "prix_souhaite": 85,
+      "date_achat": "2027-01-01",
+      "etats": ["neuf", "occasion", "reconditionné"],
+      "notes": "230 g, 4,7:1, 75 cm par tour. Vérifier « CP » gravé sur le moulinet. Plafond 90 € port compris (85 € + 5 % = 89,25 €). Pas pressé, pas avant janvier 2027."
     }
   ]
 }
