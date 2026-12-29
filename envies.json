@@ -15,7 +15,7 @@
       "recherche": "pc portable 16 go ssd 512",
       "exclure": ["pièces", "hs", "pour pièces", "écran cassé"],
       "gtin": null,
-      "prix_souhaite": 300,
+      "prix_souhaite": 450,
       "date_achat": null,
       "etats": ["neuf", "occasion", "reconditionné"],
       "notes": "Usage quotidien, un peu de montage vidéo, Home Assistant et caméras. Config minimale fixée le 29 déc. 2026 (config_min).",

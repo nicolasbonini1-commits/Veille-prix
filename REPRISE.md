@@ -6,7 +6,7 @@ Garder ce fichier court (≈ 50 lignes) ; quand il y aura de l'historique, un su
 
 ## Le projet
 - Outil perso de veille de prix, moitié appli, moitié agent IA. But de Nico : **centraliser** les recherches pour gagner du temps et les **fiabiliser** (mêmes règles à chaque fois). S'il doit tout faire à la main, l'appli ne sert à rien.
-- Liste d'envies : pour chaque produit, un prix souhaité et une date d'achat prévue. Premier cas réel : un PC portable vers 300 €, à acheter dans quelques mois.
+- Liste d'envies : pour chaque produit, un prix souhaité et une date d'achat prévue. Premier cas réel : un PC portable, prix souhaité 450 € (décision de Nico du 29 déc. 2026, 300 € avant), à comparer aux soldes à partir du 6 janv. 2027.
 - Prix comparé = prix + port. Alerte si prix total ≤ prix souhaité + 5 % (« dans la cible ») ; entre + 5 et + 10 % : « proche », sans notification.
 - Vendeurs : sites fiables ou vendeurs ≥ 4,5/5 avec ≥ 100 avis ; livraison ≤ 5 jours ouvrés. Valeurs provisoires (exemples du prompt de Nico, ses « [À COMPLÉTER] » pas encore remplis).
 - Ordre des choix : neuf, puis occasion Leboncoin (livraison possible, vendeur bien noté, annonce réelle), puis reconditionné.
@@ -44,10 +44,10 @@ Garder ce fichier court (≈ 50 lignes) ; quand il y aura de l'historique, un su
 - Corrections du skill **proposées, pas appliquées** : config minimale dans `envies.json` (processeur, écran, AZERTY ; exclure `mini pc`, `qwerty`, `qwertz`) ; Back Market traité comme Idealo (lien + capture) ; comparateur = piste, jamais une offre ; ≈ 3 recherches + 8 à 10 lectures ; garder 2 lectures pour vérifier le vendeur de la meilleure offre ; port non vérifié = « proche » au mieux ; finir par un « prix réaliste observé » par état.
 
 ## Agent Dealabs (29 déc. 2026)
-- Nico a 6 alertes par mot-clé pour le PC sur son compte Dealabs. Une tâche planifiée Claude (**prévue, pas encore créée** au 29 déc., accord de Nico attendu) lit les **e-mails** d'alerte (jamais le site), les trie avec `outils/filtre_dealabs.py`, vérifie les données manquantes chez le marchand, et ne prévient que si l'offre est au moins équivalente à la référence.
+- Nico a 6 alertes par mot-clé pour le PC sur son compte Dealabs. Une tâche planifiée Claude (« Dealabs – vérif des alertes PC », créée le 29 déc. avec l'accord de Nico, 7 h 47, 12 h 47, 18 h 47 et 21 h 47) lit les **e-mails** d'alerte (jamais le site), les trie avec `outils/filtre_dealabs.py`, vérifie les données manquantes chez le marchand, et ne prévient que si l'offre est au moins équivalente à la référence.
 - Critères : `config_min` du PC dans `envies.json` (source unique). Scores : `outils/processeurs.json` (PassMark, à compléter quand un processeur manque). Essais : `python3 outils/essai_filtre.py`.
 - Aucun deal ni e-mail n'est recopié dans ce dépôt public.
-- À confirmer : format des e-mails d'alerte par mot-clé (seul le format « Super hot » a été vu) ; `prix_souhaite` du PC encore à 300 €, alors que le marché relevé le 29 déc. est de 480 à 540 € (décision de Nico attendue).
+- À confirmer : format des e-mails d'alerte par mot-clé (seul le format « Super hot » a été vu) .
 
 ## Non vérifié
 - Si le seuil de l'alerte Idealo compte le port, et ce que contiennent les mails d'alerte (prix, port, délai, vendeur) : plus gros risque de la lecture des mails.
