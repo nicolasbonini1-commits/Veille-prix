@@ -44,7 +44,7 @@ Garder ce fichier court (≈ 50 lignes) ; quand il y aura de l'historique, un su
 - Corrections du skill **proposées, pas appliquées** : config minimale dans `envies.json` (processeur, écran, AZERTY ; exclure `mini pc`, `qwerty`, `qwertz`) ; Back Market traité comme Idealo (lien + capture) ; comparateur = piste, jamais une offre ; ≈ 3 recherches + 8 à 10 lectures ; garder 2 lectures pour vérifier le vendeur de la meilleure offre ; port non vérifié = « proche » au mieux ; finir par un « prix réaliste observé » par état.
 
 ## Agent Dealabs (29 déc. 2026)
-- Nico a 6 alertes par mot-clé pour le PC sur son compte Dealabs. Une tâche planifiée Claude lit les **e-mails** d'alerte (jamais le site), les trie avec `outils/filtre_dealabs.py`, vérifie les données manquantes chez le marchand, et ne prévient que si l'offre est au moins équivalente à la référence.
+- Nico a 6 alertes par mot-clé pour le PC sur son compte Dealabs. Une tâche planifiée Claude (**prévue, pas encore créée** au 29 déc., accord de Nico attendu) lit les **e-mails** d'alerte (jamais le site), les trie avec `outils/filtre_dealabs.py`, vérifie les données manquantes chez le marchand, et ne prévient que si l'offre est au moins équivalente à la référence.
 - Critères : `config_min` du PC dans `envies.json` (source unique). Scores : `outils/processeurs.json` (PassMark, à compléter quand un processeur manque). Essais : `python3 outils/essai_filtre.py`.
 - Aucun deal ni e-mail n'est recopié dans ce dépôt public.
 - À confirmer : format des e-mails d'alerte par mot-clé (seul le format « Super hot » a été vu) ; `prix_souhaite` du PC encore à 300 €, alors que le marché relevé le 29 déc. est de 480 à 540 € (décision de Nico attendue).
