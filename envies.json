@@ -18,7 +18,26 @@
       "prix_souhaite": 300,
       "date_achat": null,
       "etats": ["neuf", "occasion", "reconditionné"],
-      "notes": "Usage quotidien, un peu de montage vidéo, Home Assistant et caméras. Mots de recherche et config minimale à valider par Nico."
+      "notes": "Usage quotidien, un peu de montage vidéo, Home Assistant et caméras. Config minimale fixée le 29 déc. 2026 (config_min).",
+      "config_min": {
+        "_lisezmoi": "Au moins équivalent au Dell Latitude 5430 (i5-1245U, 16 Go, 512 Go). Lu par outils/filtre_dealabs.py. Décision de Nico, 29 déc. 2026 : toutes marques, caractéristiques identiques ou supérieures.",
+        "reference": "Dell Latitude 5430, Core i5-1245U, 16 Go, SSD 512 Go, 14 pouces 1920 x 1080 IPS",
+        "cpu_passmark_reference": 12707,
+        "cpu_marge": 0.05,
+        "ram_go": 16,
+        "ssd_go": 500,
+        "ecran_pouces": 13.9,
+        "ecran_pixels_largeur": 1920,
+        "windows_inclus": true,
+        "clavier": "azerty",
+        "garantie_mois": 12,
+        "prix_max": {
+          "base": 550,
+          "ssd_1to": 600,
+          "ram_32go": 650
+        },
+        "prix_foncer": 450
+      }
     },
     {
       "id": "moulinet-vanford-4000",

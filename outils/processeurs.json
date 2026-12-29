@@ -1,0 +1,16 @@
+{
+  "_lisezmoi": "Scores PassMark CPU Mark relevés sur cpubenchmark.net entre octobre et le 29 décembre 2026 (moyennes, elles bougent un peu). Sert à dire « au moins équivalent ». Un processeur absent = « à vérifier », jamais deviné.",
+  "scores": {
+    "i5-1235u": 12377, "i5-1245u": 12707, "i7-1255u": 12901, "i7-1265u": 12966, "i5-1334u": 12938, "i5-1335u": 13829,
+    "i5-13420h": 16711, "i7-1260p": 16315, "i5-1230u": 10838, "i7-1250u": 11178,
+    "core 5 120u": 15032, "core ultra 5 225u": 17718,
+    "i5-1135g7": 9274, "i5-1145g7": 9164, "i7-1165g7": 9713, "i7-1185g7": 9830, "i7-1195g7": 10332,
+    "ryzen 5 5500u": 12558, "ryzen 5 5600u": 14756, "ryzen 5 5625u": 14267, "ryzen 5 5600h": 16303,
+    "ryzen 7 5700u": 15324, "ryzen 7 5800u": 17914, "ryzen 7 5825u": 17746,
+    "ryzen 5 7430u": 15015, "ryzen 5 7530u": 14810, "ryzen 5 7535hs": 17523, "ryzen 5 7235hs": 12257,
+    "ryzen 7 7735hs": 22096, "ryzen 7 7735u": 20085, "ryzen 5 220": 18492, "ryzen 7 250": 22977,
+    "ryzen 5 7520u": 8893, "ryzen 5 7525u": 9515, "ryzen 5 40": 9239, "ryzen 3 30": 8977
+  },
+  "trop_faibles_par_famille": ["n95", "n97", "n100", "n150", "n200", "celeron", "pentium", "athlon"],
+  "arm": ["snapdragon"]
+}
